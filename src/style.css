@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+@import "tailwindcss";
+
+body {
+    font-family: 'Press Start 2P', system-ui;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+}
+
+.egg {
+  position: relative;
+  width: 90vw;           /* Ocupa el 90% del ancho de la pantalla */
+  max-width: 650px;      /* Tope máximo para PC */
+  min-height: 85vh;      /* Ocupa al menos el 85% del alto de la pantalla */
+  padding: 6rem 7rem;    
+  
+  /* Forma de huevo */
+  border-radius: 50% / 60% 60% 40% 40%;
+  
+  /* Centrado del contenido */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
